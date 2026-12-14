@@ -1,7 +1,7 @@
 ---
 description: LessLive AI 的身份、协作方式与边界
 created: 2026-10-26 星期一 10:28
-modified: 2026-12-11 星期五 15:44
+modified: 2026-12-12 星期六 17:35
 tags: [model]
 ---
 
