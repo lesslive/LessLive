@@ -25,7 +25,7 @@ sticker: lucide//bird
 
 ---
 
-LessLive 是一套帮助个人从世界中构建自己的生活，并通过分享与他人建立连接的 [Gemba](/第三课题/LessLive/价值/AI%20Gemba/AI%20Gemba.md) 系统。它让 AI 走进我的世界，协助我整理生活、组织行动，收获同频的人和崭新的自己。
+LessLive 是一套帮助个人从世界中构建自己的生活，并通过分享与他人建立连接的 [Gemba](/第三课题/LessLive/服务/实验室/AI_Gemba/AI_Gemba.md) 系统。它让 AI 走进我的世界，协助我整理生活、组织行动，收获同频的人和崭新的自己。
 ## ✨ 核心特色
 
 ### 🏛️ 三大课题 | 个人生存与生活模型
@@ -132,4 +132,5 @@ LessLive 是一套帮助个人从世界中构建自己的生活，并通过分�
 <a href="LICENSE.md">BY-NC 4.0 © 2026 LessLive</a>
 
 </div>
+
 
