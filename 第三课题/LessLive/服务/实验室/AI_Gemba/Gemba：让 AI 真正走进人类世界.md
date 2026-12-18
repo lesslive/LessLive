@@ -1,10 +1,10 @@
 ---
 description: Gemba 是人类世界，是用户所处的生活环境与人生状态；当它被结构化地写下来，就成为同时服务人类和 AI 的一整套系统。
 created: 2026-12-15 星期二 01:01
-modified: 2026-12-15 星期二 23:38
+modified: 2026-12-18 星期五 04:51
 tags: []
 status: 活跃
-Published: false
+Published: true
 link: " "
 ---
 
