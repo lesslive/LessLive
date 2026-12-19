@@ -1,8 +1,9 @@
 ---
-description: Gemba的系统性介绍
-created: 2026-12-15 星期二 00:45
-modified: 2026-12-18 星期五 09:45
-tags: []
+description: gemba 的详细设计原理和应用方法
+created: 2026-12-19 星期六 00:51
+modified: 2026-12-19 星期六 17:23
+tags: [model]
+Published: https://github.com/orgs/lesslive/discussions/6
 ---
 
 ## 引言
@@ -30,11 +31,11 @@ flowchart TD
 
     P --> C
     SK --> C
-    GE ==> C
+    GE --> C
     C --> H
     H --> M
 
-    style GE fill:#fef3c7
+    style GE fill:#fef3c7,stroke:#d97706,stroke-width:2px,rx:8,ry:8,color:#78350f
 ```
 
 **一个例子**：一个人让 AI 制定创业计划。AI 可以研究市场、分析竞争、设计商业模式、制定财务预测。但它可能不知道：
@@ -136,7 +137,7 @@ AI 可以帮助人完成其中大量工作，但无法替人承担这个责任�
 | 概念 | 定位 | 说明 |
 | --- | --- | --- |
 | Gemba | 个人世界的结构化表达 | 人主动选择、整理、解释和提炼自己的现实生活 |
-| LessLive | 构建 Gemba 的方法论与实践工具 | 通过阿德勒思想和生活设计，把个人认知转化为可持续的生活实践 |
+| LessLive | 一个完整的 Gemba 实例 | 由方法论（官方维护）和笔记库（用户维护）构成 |
 | AI | 进入 Gemba 的协作者 | 理解个人上下文，辅助分析、规划、创造和行动 |
 
 <!-- gogoga-table: {"w":[118]} -->
