@@ -4,7 +4,7 @@
 ## 版权声明
 ### 官方资产｜系统模型与框架
 - **版权归属**：本仓库内所有 LessLive 官方模型、框架结构、系统指南及提示词（包含但不限于带有 `model` 标签的文件），版权归 **johorner (LessLive)** 所有。
-- **许可协议**：遵循 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans) （署名—非商业性使用 4.0 国际）协议。
+- **许可协议**：遵循 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.zh-hans) （署名：非商业性使用 4.0 国际）协议。
 - **自由使用**：您可以复制、分发、修改本框架，不需要任何许可。
 - **署名原则**：如果您基于它做解读、翻译或衍生作品，请保留原作者署名（johorner / LessLive）及原仓库链接。署名不得暗示作者为您或您的商业行为背书。
 - **商业限制**：**禁止将本系统框架用于商业售卖**（包括但不限于售卖模板、付费社群、出版成书等）。

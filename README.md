@@ -1,16 +1,12 @@
 
 <div align="center">
 <h1>我的 AI 生活</h1>
-
 <a href="https://github.com/lesslive"><img src="https://img.shields.io/badge/Join-LessLive-orange.svg" alt="Join LessLive"></a>
 <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue.svg" alt="License">
 <img src="https://img.shields.io/badge/Community-Open-brightgreen.svg" alt="Community">
 <img src="https://img.shields.io/badge/Obsidian-v1.0+-purple.svg" alt="Obsidian">
 <p>Maximal world, yet minimal living.</p>
 <p><strong>世界最大化，但生活最小化</strong></p>
-
-
-
 </div>
 
 ---
@@ -36,11 +32,11 @@ LessLive 是一套帮助个人从世界中构建自己的生活，并通过分�
 ### 🧰 五大工具 | 普通人用的大厂方法  
 
 把非暴力沟通、英雄之旅、马斯洛需求以及 AARRR、OKR、SB7 等知名方法，改造成对普通人友好、拿来就能用的个人工具：
-- [生活主义画布](/第二课题/能力/生活主义画布/生活主义画布.md)：厘清生活主线的叙事框架和边界，不因混乱和迎合而内耗
-- [新马斯洛需求](/第二课题/能力/新马斯洛需求/新马斯洛需求.md)：定位当前阶段，评估策略的轻重缓急，做理性投入的决策
-- [对外行动三角](/第二课题/能力/对外行动三角/对外行动三角.md)：展示价值、汇报进度、提供服务，让输出内容饱满且精彩
-- [旅程设计看板](/第二课题/能力/旅程设计看板/旅程设计看板.md)：将宏大目标拆解为具体目标和关键成果，让行动高效有序
-- [第一人称法则](/第二课题/能力/第一人称法则/第一人称法则.md)：从我，到我和你，再到我们一起，让人们看一场人生电影
+- [生活主义画布](/第二课题/能力/生活主义画布.md)：厘清生活主线的叙事框架和边界，不因混乱和迎合而内耗
+- [新马斯洛需求](/第二课题/能力/新马斯洛需求.md)：定位当前阶段，评估策略的轻重缓急，做理性投入的决策
+- [对外行动三角](/第二课题/能力/对外行动三角.md)：展示价值、汇报进度、提供服务，让输出内容饱满且精彩
+- [旅程设计看板](/第二课题/能力/旅程设计看板.md)：将宏大目标拆解为具体目标和关键成果，让行动高效有序
+- [第一人称法则](/第二课题/能力/第一人称法则.md)：从我，到我和你，再到我们一起，让人们看一场人生电影
 
 ### ⚡ 三大原则｜吃透 AI 时代的红利
 
